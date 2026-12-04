@@ -1,0 +1,21 @@
+node_modules
+dist
+dist-server
+.DS_Store
+.vscode
+*.local
+
+# Environment
+.env
+.env.local
+
+# Drizzle migrations (generated)
+drizzle/
+
+.vercel
+.env.*
+!.env.example
+*.tsbuildinfo
+
+coverage/
+.env*
